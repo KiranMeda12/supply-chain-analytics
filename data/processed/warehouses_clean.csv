@@ -1,0 +1,11 @@
+warehouse_id,location,capacity
+WH-01,Chicago,40535
+WH-02,Chicago,23067
+WH-03,New York,33599
+WH-04,Chicago,45222
+WH-05,Phoenix,21837
+WH-06,Los Angeles,24039
+WH-07,Los Angeles,40818
+WH-08,New York,29115
+WH-09,Houston,20965
+WH-10,New York,34538

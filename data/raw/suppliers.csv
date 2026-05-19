@@ -1,0 +1,51 @@
+supplier_id,supplier_name,location,rating
+SUP-001,Supplier_1,Berlin,4.5
+SUP-002,Supplier_2,Houston,3.0
+SUP-003,Supplier_3,Phoenix,3.8
+SUP-004,Supplier_4,Berlin,4.0
+SUP-005,Supplier_5,Chicago,2.6
+SUP-006,Supplier_6,Tokyo,4.0
+SUP-007,Supplier_7,Phoenix,2.9
+SUP-008,Supplier_8,Phoenix,2.7
+SUP-009,Supplier_9,Berlin,4.9
+SUP-010,Supplier_10,Los Angeles,4.9
+SUP-011,Supplier_11,Chicago,4.5
+SUP-012,Supplier_12,Berlin,3.3
+SUP-013,Supplier_13,Chicago,2.7
+SUP-014,Supplier_14,Chicago,4.2
+SUP-015,Supplier_15,Tokyo,3.6
+SUP-016,Supplier_16,Phoenix,2.8
+SUP-017,Supplier_17,Houston,3.7
+SUP-018,Supplier_18,Tokyo,2.6
+SUP-019,Supplier_19,Tokyo,4.8
+SUP-020,Supplier_20,Chicago,3.1
+SUP-021,Supplier_21,London,4.2
+SUP-022,Supplier_22,Phoenix,3.3
+SUP-023,Supplier_23,Los Angeles,3.8
+SUP-024,Supplier_24,Tokyo,3.9
+SUP-025,Supplier_25,Houston,3.0
+SUP-026,Supplier_26,London,4.9
+SUP-027,Supplier_27,London,4.4
+SUP-028,Supplier_28,Los Angeles,4.8
+SUP-029,Supplier_29,Tokyo,4.7
+SUP-030,Supplier_30,Houston,4.0
+SUP-031,Supplier_31,Phoenix,4.8
+SUP-032,Supplier_32,New York,2.7
+SUP-033,Supplier_33,Houston,3.0
+SUP-034,Supplier_34,Los Angeles,2.6
+SUP-035,Supplier_35,London,3.3
+SUP-036,Supplier_36,Phoenix,3.5
+SUP-037,Supplier_37,Houston,3.2
+SUP-038,Supplier_38,New York,4.6
+SUP-039,Supplier_39,New York,3.4
+SUP-040,Supplier_40,Chicago,3.2
+SUP-041,Supplier_41,Chicago,3.9
+SUP-042,Supplier_42,Berlin,2.9
+SUP-043,Supplier_43,Los Angeles,4.5
+SUP-044,Supplier_44,Tokyo,2.7
+SUP-045,Supplier_45,Houston,5.0
+SUP-046,Supplier_46,Houston,4.4
+SUP-047,Supplier_47,Tokyo,3.0
+SUP-048,Supplier_48,Berlin,2.5
+SUP-049,Supplier_49,London,4.5
+SUP-050,Supplier_50,London,4.3
